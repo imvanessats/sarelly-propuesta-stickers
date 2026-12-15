@@ -45,6 +45,12 @@ figcaption{margin-top:14px;font-size:15px}figcaption b{display:block;font-weight
 .note{background:var(--rosa);border-radius:20px;padding:28px 30px;max-width:780px}
 .note h2{margin-bottom:10px}
 footer{margin-top:56px;font-size:13px;color:#8a6d73}
+.prop{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:56px;align-items:center}
+.prop .phone{max-width:380px}
+.prop-txt>p{max-width:520px;margin:6px 0 24px}
+.pt{background:#fff;border-radius:18px;padding:16px 20px 18px;margin-bottom:14px;max-width:520px}
+.pt .tag{margin:0 0 6px}.pt b{display:block;font-weight:800;font-stretch:80%;font-size:20px;color:var(--vino)}.pt p{font-size:15px;margin-top:2px}
+@media (max-width:760px){.prop{grid-template-columns:1fr;gap:32px}}
 </style></head><body>
 <div class="wrap">
   <span class="eyebrow">Sarelly · TikTok LIVE · Diciembre 2026</span>
@@ -58,41 +64,22 @@ footer{margin-top:56px;font-size:13px;color:#8a6d73}
     <div><b>Stickers pequeños a los costados</b>Hablan de lanzamientos y de cómo aplicar los productos, con los tonos de la marca.</div>
   </div>
 
-  <section class="sec">
-    <h2>Así se vería en pantalla</h2>
-    <p>Sobre una captura real del LIVE de México. Como máximo dos stickers a la vez, uno de cada lado, para no tapar a la host ni los productos. Los stickers irían rotando según el momento del LIVE.</p>
-    <div class="phones" id="phones">
-      <figure><div class="phone">
-        <img src="img/s1.png" alt="" style="left:0.94%;top:57.2%;width:26.41%">
-        <img class="b" src="img/s3.png" alt="" style="left:74.41%;top:55.96%;width:24.65%">
-      </div><figcaption><b>Momento lanzamiento</b>Producto nuevo + en qué link está</figcaption></figure>
-      <figure><div class="phone">
-        <img src="img/s4.png" alt="" style="left:0.94%;top:56.39%;width:26.41%">
-        <div class="cyc b" style="left:71.48%;top:45.12%;width:27.58%;animation-delay:-2.2s"><img src="img/s7_1.png" alt=""><img src="img/s7_2.png" alt=""><img src="img/s7_3.png" alt=""></div>
-      </div><figcaption><b>Swatches + así se aplica</b>Los tonos van cambiando entre tres tonos de piel</figcaption></figure>
-      <figure><div class="phone">
-        <img src="img/s6.png" alt="" style="left:0.94%;top:59.37%;width:28.76%">
-        <img class="b" src="img/s5.png" alt="" style="left:69.72%;top:58.88%;width:29.34%">
-      </div><figcaption><b>Cómo y dónde se aplica</b>Zonas de aplicación + paso a paso</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2>Los 6 stickers</h2>
-    <p>Dos para lanzamientos y cuatro para la aplicación de producto. Los productos y textos son de ejemplo y se pueden cambiar según lo que se presente en cada LIVE.</p>
-    <div class="grid">
-      <div class="card"><div class="img"><img src="img/s1.png" alt="Sticker Nuevo Horse Lashes"></div><span class="tag l">Lanzamiento</span><b>Print “Nuevo”</b><p>Foto del producto nuevo con sello “NEW”.</p></div>
-      <div class="card"><div class="img"><img src="img/s3.png" alt="Etiqueta LINK 1"></div><span class="tag l">Lanzamiento</span><b>Etiqueta “LINK”</b><p>Indica en qué link de la tienda está el producto.</p></div>
-      <div class="card"><div class="img"><img src="img/s4.png" alt="Así se aplica"></div><span class="tag a">Aplicación</span><b>“Así se aplica”</b><p>Foto de aplicación con un tip corto.</p></div>
-      <div class="card"><div class="img"><img src="img/s5.png" alt="Paso a paso"></div><span class="tag a">Aplicación</span><b>Paso a paso</b><p>Tres pasos cortos, legibles en el celular.</p></div>
-      <div class="card"><div class="img"><img src="img/s6.png" alt="Dónde se aplica"></div><span class="tag a">Aplicación</span><b>“Aplícalo aquí”</b><p>Las zonas donde va el producto.</p></div>
-      <div class="card"><div class="img"><div class="cyc"><img src="img/s7_1.png" alt=""><img src="img/s7_2.png" alt="Swatches en tres tonos de piel"><img src="img/s7_3.png" alt=""></div></div><span class="tag a">Aplicación</span><b>Swatches en cada piel</b><p>Animado: los mismos tonos van cambiando entre tres tonos de piel. Con las fotos que nos compartieron.</p></div>
+  <section class="sec prop">
+    <div class="prop-phone"><div class="phone">
+      <img src="img/s1.png" alt="" style="left:0.94%;top:57.2%;width:26.41%">
+      <div class="cyc b" style="left:71.48%;top:45.12%;width:27.58%;animation-delay:-2.2s"><img src="img/s7_1.png" alt=""><img src="img/s7_2.png" alt="Swatches en tres tonos de piel"><img src="img/s7_3.png" alt=""></div>
+    </div></div>
+    <div class="prop-txt">
+      <h2>Así se vería en pantalla</h2>
+      <p>Sobre una captura real del LIVE de México. El logo se queda en la repisa y solo hay dos stickers pequeños, uno de cada lado, para no tapar a la host ni los productos.</p>
+      <div class="pt"><span class="tag l">Izquierda · Lanzamiento</span><b>Print “Nuevo”</b><p>Presenta el producto nuevo que se está mostrando en el LIVE. El producto y el texto cambian según el lanzamiento.</p></div>
+      <div class="pt"><span class="tag a">Derecha · Aplicación</span><b>Swatches “Mismo tono en cada piel”</b><p>Con las fotos que nos compartieron: los tonos florencia, hortensia, lili y rosela van cambiando entre tres tonos de piel, con un movimiento suave.</p></div>
     </div>
   </section>
 
   <div class="note">
     <h2>Siguiente paso</h2>
-    <p>Con sus comentarios ajustamos colores, textos o productos, y después animamos las piezas finales con una entrada y salida suaves, sin movimiento a pantalla completa. Si tienen más fotos de aplicación o swatches que prefieran usar, con gusto las integramos.</p>
+    <p>Con sus comentarios ajustamos colores, textos o productos, y después animamos las dos piezas finales con una entrada y salida suaves, sin movimiento a pantalla completa. Si tienen más fotos de aplicación o swatches que prefieran usar, con gusto las integramos.</p>
   </div>
   <footer>Propuesta preparada por Auras para Sarelly · Vista previa, no son las piezas finales.</footer>
 </div>

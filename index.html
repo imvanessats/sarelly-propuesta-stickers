@@ -20,11 +20,10 @@ h2{font-weight:900;font-stretch:66%;font-size:clamp(30px,4vw,44px);line-height:1
 .phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;align-items:start}
 figure{text-align:center}
 figcaption{margin-top:14px;font-size:15px}figcaption b{display:block;font-weight:800;font-stretch:80%;font-size:19px;color:var(--vino)}
-.phone{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:1080/1810;border-radius:28px;overflow:hidden;
+.phone{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:923/2000;border-radius:28px;overflow:hidden;
   background:url(img/live.jpg) center/cover;box-shadow:0 0 0 8px #1d1416,0 24px 50px rgba(60,10,20,.35)}
-.phone img{position:absolute;height:auto;opacity:0;animation:pop .9s cubic-bezier(.34,1.56,.64,1) forwards,flt 4.5s ease-in-out 1.2s infinite}
-.phone img.logo{animation:fade 1s ease forwards}
-.phone img.b{animation-delay:.35s,1.6s}
+.phone img{position:absolute;height:auto;animation:flt 4.5s ease-in-out infinite}
+.phone img.b{animation-delay:-2.2s}
 @keyframes pop{0%{opacity:0;transform:translateY(-24px) scale(.6)}60%{opacity:1}100%{opacity:1;transform:none}}
 @keyframes flt{0%,100%{opacity:1;transform:translateY(0)}50%{opacity:1;transform:translateY(-5px)}}
 @keyframes fade{to{opacity:1}}
@@ -55,25 +54,21 @@ footer{margin-top:56px;font-size:13px;color:#8a6d73}
 
   <section class="sec">
     <h2>Así se vería en pantalla</h2>
-    <p>Como máximo dos stickers a la vez, uno de cada lado, para no tapar a la host ni los productos. Los stickers irían rotando según el momento del LIVE.</p>
+    <p>Sobre una captura real del LIVE de México. Como máximo dos stickers a la vez, uno de cada lado, para no tapar a la host ni los productos. Los stickers irían rotando según el momento del LIVE.</p>
     <div class="phones" id="phones">
       <figure><div class="phone">
-        <img class="logo" src="img/logo.png" alt="Logo Sarelly" style="left:68.06%;top:29.83%;width:29.65%">
-        <img src="img/s1.png" alt="" style="left:0;top:10.77%;width:29.12%">
-        <img class="b" src="img/s2.png" alt="" style="left:70.37%;top:10.5%;width:26.56%">
+        <img src="img/s1.png" alt="" style="left:-1.3%;top:59.0%;width:37.92%">
+        <img class="b" src="img/s2.png" alt="" style="left:61.21%;top:60.2%;width:40.09%">
       </div><figcaption><b>Momento lanzamiento</b>Producto nuevo + sello “Ya llegó”</figcaption></figure>
       <figure><div class="phone">
-        <img class="logo" src="img/logo.png" alt="Logo Sarelly" style="left:68.06%;top:29.83%;width:29.65%">
-        <img src="img/s4.png" alt="" style="left:0;top:10.77%;width:28.24%">
-        <img class="b" src="img/s6.png" alt="" style="left:70.83%;top:11.33%;width:28.84%">
+        <img src="img/s4.png" alt="" style="left:-1.3%;top:58.3%;width:37.92%">
+        <img class="b" src="img/s6.png" alt="" style="left:59.05%;top:61.7%;width:42.25%">
       </div><figcaption><b>Momento aplicación</b>Cómo se aplica + dónde va</figcaption></figure>
       <figure><div class="phone">
-        <img class="logo" src="img/logo.png" alt="Logo Sarelly" style="left:68.06%;top:29.83%;width:29.65%">
-        <img src="img/s3.png" alt="" style="left:.46%;top:10.5%;width:26.07%">
-        <img class="b" src="img/s5.png" alt="" style="left:67.59%;top:11.33%;width:30%">
+        <img src="img/s3.png" alt="" style="left:-1.3%;top:59.0%;width:35.75%">
+        <img class="b" src="img/s5.png" alt="" style="left:57.96%;top:61.7%;width:43.34%">
       </div><figcaption><b>Link + paso a paso</b>Producto en la tienda + pasos de aplicación</figcaption></figure>
     </div>
-    <div style="text-align:center"><button class="replay" onclick="replay()">Ver la entrada otra vez</button></div>
   </section>
 
   <section class="sec">
@@ -95,7 +90,4 @@ footer{margin-top:56px;font-size:13px;color:#8a6d73}
   </div>
   <footer>Propuesta preparada por Auras para Sarelly · Vista previa, no son las piezas finales.</footer>
 </div>
-<script>
-function replay(){document.querySelectorAll('.phone img').forEach(i=>{i.style.animation='none';i.offsetHeight;i.style.animation=''})}
-</script>
 </body></html>

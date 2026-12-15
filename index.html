@@ -20,10 +20,16 @@ h2{font-weight:900;font-stretch:66%;font-size:clamp(30px,4vw,44px);line-height:1
 .phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;align-items:start}
 figure{text-align:center}
 figcaption{margin-top:14px;font-size:15px}figcaption b{display:block;font-weight:800;font-stretch:80%;font-size:19px;color:var(--vino)}
-.phone{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:923/2000;border-radius:28px;overflow:hidden;
+.phone{position:relative;width:100%;max-width:340px;margin:0 auto;aspect-ratio:852/1846;border-radius:28px;overflow:hidden;
   background:url(img/live.jpg) center/cover;box-shadow:0 0 0 8px #1d1416,0 24px 50px rgba(60,10,20,.35)}
 .phone img{position:absolute;height:auto;animation:flt 4.5s ease-in-out infinite}
 .phone img.b{animation-delay:-2.2s}
+.cyc{position:absolute;animation:flt 4.5s ease-in-out infinite}
+.cyc img{position:relative;display:block;width:100%;height:auto;animation:none}
+.cyc img+img{position:absolute;left:0;top:0}
+.cyc img{opacity:0;animation:cyc 9s infinite}.cyc img:nth-child(1){animation-delay:0s}.cyc img:nth-child(2){animation-delay:3s}.cyc img:nth-child(3){animation-delay:6s}
+@keyframes cyc{0%{opacity:0}6%,33%{opacity:1}39%,100%{opacity:0}}
+.card .cyc{position:relative;height:100%;animation:none}.card .cyc img{height:100%;width:auto;max-width:none}
 @keyframes pop{0%{opacity:0;transform:translateY(-24px) scale(.6)}60%{opacity:1}100%{opacity:1;transform:none}}
 @keyframes flt{0%,100%{opacity:1;transform:translateY(0)}50%{opacity:1;transform:translateY(-5px)}}
 @keyframes fade{to{opacity:1}}
@@ -57,36 +63,36 @@ footer{margin-top:56px;font-size:13px;color:#8a6d73}
     <p>Sobre una captura real del LIVE de México. Como máximo dos stickers a la vez, uno de cada lado, para no tapar a la host ni los productos. Los stickers irían rotando según el momento del LIVE.</p>
     <div class="phones" id="phones">
       <figure><div class="phone">
-        <img src="img/s1.png" alt="" style="left:-1.3%;top:59.0%;width:37.92%">
-        <img class="b" src="img/s2.png" alt="" style="left:61.21%;top:60.2%;width:40.09%">
-      </div><figcaption><b>Momento lanzamiento</b>Producto nuevo + sello “Ya llegó”</figcaption></figure>
+        <img src="img/s1.png" alt="" style="left:0.94%;top:57.2%;width:26.41%">
+        <img class="b" src="img/s3.png" alt="" style="left:74.41%;top:55.96%;width:24.65%">
+      </div><figcaption><b>Momento lanzamiento</b>Producto nuevo + en qué link está</figcaption></figure>
       <figure><div class="phone">
-        <img src="img/s4.png" alt="" style="left:-1.3%;top:58.3%;width:37.92%">
-        <img class="b" src="img/s6.png" alt="" style="left:59.05%;top:61.7%;width:42.25%">
-      </div><figcaption><b>Momento aplicación</b>Cómo se aplica + dónde va</figcaption></figure>
+        <img src="img/s4.png" alt="" style="left:0.94%;top:56.39%;width:26.41%">
+        <div class="cyc b" style="left:71.48%;top:45.12%;width:27.58%;animation-delay:-2.2s"><img src="img/s7_1.png" alt=""><img src="img/s7_2.png" alt=""><img src="img/s7_3.png" alt=""></div>
+      </div><figcaption><b>Swatches + así se aplica</b>Los tonos van cambiando entre tres tonos de piel</figcaption></figure>
       <figure><div class="phone">
-        <img src="img/s3.png" alt="" style="left:-1.3%;top:59.0%;width:35.75%">
-        <img class="b" src="img/s5.png" alt="" style="left:57.96%;top:61.7%;width:43.34%">
-      </div><figcaption><b>Link + paso a paso</b>Producto en la tienda + pasos de aplicación</figcaption></figure>
+        <img src="img/s6.png" alt="" style="left:0.94%;top:59.37%;width:28.76%">
+        <img class="b" src="img/s5.png" alt="" style="left:69.72%;top:58.88%;width:29.34%">
+      </div><figcaption><b>Cómo y dónde se aplica</b>Zonas de aplicación + paso a paso</figcaption></figure>
     </div>
   </section>
 
   <section class="sec">
     <h2>Los 6 stickers</h2>
-    <p>Tres para lanzamientos y tres para la aplicación de producto. Los productos y textos son de ejemplo y se pueden cambiar según lo que se presente en cada LIVE.</p>
+    <p>Dos para lanzamientos y cuatro para la aplicación de producto. Los productos y textos son de ejemplo y se pueden cambiar según lo que se presente en cada LIVE.</p>
     <div class="grid">
       <div class="card"><div class="img"><img src="img/s1.png" alt="Sticker Nuevo Horse Lashes"></div><span class="tag l">Lanzamiento</span><b>Print “Nuevo”</b><p>Foto del producto nuevo con sello “NEW”.</p></div>
-      <div class="card"><div class="img"><img src="img/s2.png" alt="Sello Ya llegó"></div><span class="tag l">Lanzamiento</span><b>Sello “Ya llegó”</b><p>Sello redondo para anunciar un lanzamiento exclusivo del LIVE.</p></div>
       <div class="card"><div class="img"><img src="img/s3.png" alt="Etiqueta LINK 1"></div><span class="tag l">Lanzamiento</span><b>Etiqueta “LINK”</b><p>Indica en qué link de la tienda está el producto.</p></div>
       <div class="card"><div class="img"><img src="img/s4.png" alt="Así se aplica"></div><span class="tag a">Aplicación</span><b>“Así se aplica”</b><p>Foto de aplicación con un tip corto.</p></div>
       <div class="card"><div class="img"><img src="img/s5.png" alt="Paso a paso"></div><span class="tag a">Aplicación</span><b>Paso a paso</b><p>Tres pasos cortos, legibles en el celular.</p></div>
       <div class="card"><div class="img"><img src="img/s6.png" alt="Dónde se aplica"></div><span class="tag a">Aplicación</span><b>“Aplícalo aquí”</b><p>Las zonas donde va el producto.</p></div>
+      <div class="card"><div class="img"><div class="cyc"><img src="img/s7_1.png" alt=""><img src="img/s7_2.png" alt="Swatches en tres tonos de piel"><img src="img/s7_3.png" alt=""></div></div><span class="tag a">Aplicación</span><b>Swatches en cada piel</b><p>Animado: los mismos tonos van cambiando entre tres tonos de piel. Con las fotos que nos compartieron.</p></div>
     </div>
   </section>
 
   <div class="note">
     <h2>Siguiente paso</h2>
-    <p>Con sus comentarios ajustamos colores, textos o productos, y después animamos las piezas finales con una entrada y salida suaves, sin movimiento a pantalla completa. Si tienen fotos de aplicación que prefieran usar, con gusto las integramos.</p>
+    <p>Con sus comentarios ajustamos colores, textos o productos, y después animamos las piezas finales con una entrada y salida suaves, sin movimiento a pantalla completa. Si tienen más fotos de aplicación o swatches que prefieran usar, con gusto las integramos.</p>
   </div>
   <footer>Propuesta preparada por Auras para Sarelly · Vista previa, no son las piezas finales.</footer>
 </div>

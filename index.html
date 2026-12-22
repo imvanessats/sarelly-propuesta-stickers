@@ -18,20 +18,15 @@ b,h3{font-family:Matter,sans-serif;font-weight:600}
 .op h2{margin-bottom:4px}.op p{color:var(--g);font-size:15px;margin-bottom:18px;min-height:3em}
 .phone{position:relative;aspect-ratio:941/1672;border-radius:32px;overflow:hidden;background:url(img/live.jpg?v=20) center/cover;box-shadow:0 0 0 7px #151515,0 20px 44px rgba(0,0,0,.18)}
 .st{position:absolute}.st img{display:block;width:100%;height:auto}
-.st img+img{position:absolute;left:0;top:0}
-.cyc img{opacity:0}.cyc img.prev{opacity:1;z-index:1}.cyc img.on{opacity:1;z-index:2;transition:opacity .6s ease}
 .link{left:2.98%;top:53.71%;width:20.83%}.flash{left:74.18%;top:25.84%;width:22.85%}.sw{left:78.43%;top:51.32%;width:18.92%}
-.anim .link{animation:flt 5s ease-in-out infinite}.anim .sw{animation:flt 5s ease-in-out -2.5s infinite}
-.anim .flash{animation:swing 6s ease-in-out infinite}
-@keyframes flt{50%{transform:translateY(-1.2%)}}
-@keyframes swing{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+.phone video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:24px 0 80px}
-.card{text-align:center}.card div{background:#F4C9D6;border-radius:20px;height:320px;padding:18px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
-.card img{max-width:100%;max-height:100%}.card p{font-size:14px;color:var(--g)}
+.card{text-align:center}.card div{border-radius:20px;overflow:hidden;aspect-ratio:3/4;margin-bottom:12px}
+.card video{display:block;width:100%;height:100%;object-fit:cover}.card p{font-size:14px;color:var(--g)}
 ul{margin:18px 0 72px;padding-left:20px;max-width:680px}li{margin-bottom:8px}
 .next{background:var(--am);border-radius:24px;padding:28px 30px;max-width:680px}.next p{margin-top:8px}
 footer{margin-top:48px;font-size:13px;color:var(--g)}
-@media(max-width:760px){.phones{grid-template-columns:minmax(0,360px)}.op p{min-height:0}.grid{grid-template-columns:1fr 1fr}.card div{height:260px}}
+@media(max-width:760px){.phones{grid-template-columns:minmax(0,360px)}.op p{min-height:0}.grid{grid-template-columns:1fr 1fr}}
 </style></head><body><div class="wrap">
 <h1>Stickers para los LIVEs, versión 2</h1>
 <p class="lead">Ajustamos los stickers con sus comentarios y los colocamos sobre el mockup que nos compartieron. Hay dos opciones con el mismo diseño: sin animar y animada.</p>
@@ -39,24 +34,27 @@ footer{margin-top:48px;font-size:13px;color:var(--g)}
 <div class="phones">
   <div class="op"><h2>Opción A: sin animar</h2><p>Los stickers se quedan fijos en su lugar.</p>
     <div class="phone"><div class="st link"><img src="img/v2_link_mil.png?v=20" alt="Link 1, Mil Sombras Rosa"></div><div class="st flash"><img src="img/v2_flash.png?v=20" alt="Flash sale, con sus tap taps"></div><div class="st sw"><img src="img/v2_sw_florencia.png?v=20" alt="Swatches, tono Florencia"></div></div></div>
-  <div class="op"><h2>Opción B: animada</h2><p>Movimiento suave: cambian el producto y el tono, y el aro se mece.</p>
-    <div class="phone anim"><div class="st link cyc" data-ms="6000"><img class="on" src="img/v2_link_mil.png?v=20" alt="Link 1, Mil Sombras Rosa"><img src="img/v2_link_choc.png?v=20" alt="Link 1, Chocolate Eyes Bundle"></div><div class="st flash"><img src="img/v2_flash.png?v=20" alt="Flash sale, con sus tap taps"></div><div class="st sw cyc" data-ms="3000"><img class="on" src="img/v2_sw_florencia.png?v=20" alt="Swatches, tono Florencia"><img src="img/v2_sw_hortensia.png?v=20" alt="Tono Hortensia"><img src="img/v2_sw_lili.png?v=20" alt="Tono Lili"><img src="img/v2_sw_rosela.png?v=20" alt="Tono Rosela"></div></div></div>
+  <div class="op"><h2>Opción B: animada</h2><p>Los stickers entran y salen, cambian el producto y el tono, y el aro gira.</p>
+    <div class="phone"><video src="vid/pantalla.mp4?v=21" poster="vid/pantalla.jpg?v=21" autoplay muted loop playsinline preload="auto" aria-label="Pantalla del LIVE con los stickers animados"></video></div></div>
 </div>
 
-<h2>Los stickers</h2>
+<h2>Los stickers en movimiento</h2>
 <div class="grid">
-  <div class="card"><div><img src="img/v2_link_mil.png?v=20" alt=""></div><b>Link · Mil Sombras Rosa</b><p>Producto y cómo se ve aplicado</p></div>
-  <div class="card"><div><img src="img/v2_link_choc.png?v=20" alt=""></div><b>Link · Chocolate Eyes</b><p>Mismo formato para el bundle</p></div>
-  <div class="card"><div><img src="img/v2_flash.png?v=20" alt=""></div><b>Flash Sale</b><p>Para activar los tap taps</p></div>
-  <div class="card"><div><img src="img/v2_sw_hortensia.png?v=20" alt=""></div><b>Swatches</b><p>Florencia, Hortensia, Lili y Rosela</p></div>
+  <div class="card"><div><video src="vid/link_mil.mp4?v=21" poster="vid/link_mil.jpg?v=21" autoplay muted loop playsinline preload="auto" aria-label="Link · Mil Sombras Rosa"></video></div><b>Link · Mil Sombras Rosa</b><p>Producto y cómo se ve aplicado</p></div>
+  <div class="card"><div><video src="vid/link_choc.mp4?v=21" poster="vid/link_choc.jpg?v=21" autoplay muted loop playsinline preload="auto" aria-label="Link · Chocolate Eyes"></video></div><b>Link · Chocolate Eyes</b><p>Mismo formato para el bundle</p></div>
+  <div class="card"><div><video src="vid/flash.mp4?v=21" poster="vid/flash.jpg?v=21" autoplay muted loop playsinline preload="auto" aria-label="Flash Sale"></video></div><b>Flash Sale</b><p>Gira sin parar para activar los tap taps</p></div>
+  <div class="card"><div><video src="vid/swatches.mp4?v=21" poster="vid/swatches.jpg?v=21" autoplay muted loop playsinline preload="auto" aria-label="Swatches"></video></div><b>Swatches</b><p>11 tonos: Tint Duo Telenovela, Lip Duo Rubí y Buchón</p></div>
 </div>
 
 <h2>Qué ajustamos</h2>
-<ul><li>Una sola paleta: amarillo bebé, azul claro y blanco. Quitamos el rojo de los gráficos.</li><li>Una sola tipografía en todos los stickers: Matter, la que usan en su sitio.</li><li>Formas y acomodo basados en su mockup, con fotos reales de producto.</li></ul>
+<ul><li>Una sola paleta: amarillo bebé, azul claro y blanco. Quitamos el rojo de los gráficos.</li><li>Una sola tipografía en todos los stickers: Matter, la que usan en su sitio.</li><li>Formas y acomodo basados en su mockup, con fotos reales de producto.</li><li>Movimiento limpio en la opción animada, sin brillos ni reflejos.</li></ul>
 
 <div class="next"><h2>¿Opción A u opción B?</h2><p>Con su elección y sus comentarios preparamos las piezas finales.</p></div>
 <footer>Propuesta de Auras para Sarelly. Vista previa, no son las piezas finales.</footer>
 </div>
 <script>
-document.querySelectorAll('.cyc').forEach(c=>{const m=[...c.children];let i=0;setInterval(()=>{m.forEach(e=>e.classList.remove('prev'));m[i].classList.replace('on','prev');i=(i+1)%m.length;m[i].classList.add('on')},+c.dataset.ms)});
+// Si el celular bloquea el autoplay (ahorro de batería), arrancan al primer toque.
+const vs=[...document.querySelectorAll('video')],go=()=>vs.forEach(v=>{v.muted=true;if(v.paused)v.play().catch(()=>{})});
+go();['touchend','click'].forEach(e=>document.addEventListener(e,go));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)go()});
 </script></body></html>
